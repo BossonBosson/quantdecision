@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuantDecision, Étudiants</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Questrial&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
+<style>h1,h2,h3,h4{font-family:Questrial,Arial,sans-serif}body{margin:0}a{color:#f5b942}a:hover{color:#ffd98a}html{scroll-behavior:smooth}
+nav a{padding:12px 0;text-decoration:none;font-weight:600}
+div[style*="border-radius:12px"]{transition:transform .25s,box-shadow .25s}
+div[style*="border-radius:12px"]:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(29,78,216,.16)}
+h1{animation:up .8s ease-out}
+.line{stroke-dasharray:900;animation:draw 2.5s ease-out}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+@keyframes draw{from{stroke-dashoffset:900}}
+@supports (animation-timeline:view()){section[id]{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 25%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+nav a{color:#fff}nav a[href="contact.html"]{background:#f5b942;color:#0a1033;padding:12px 20px;border-radius:8px}
+.net{animation:float 14s ease-in-out infinite alternate}
+@keyframes float{from{transform:rotate(-5deg) scale(.96)}to{transform:rotate(6deg) scale(1.03)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+</head>
+<body>
+
+<div style="font-family:'Source Sans 3',Arial,sans-serif;background:linear-gradient(170deg,#070b24 0%,#14236b 55%,#0a1033 100%);color:#fff;min-height:100vh">
+<div style="max-width:1100px;margin:0 auto;padding:24px;display:flex;flex-direction:column;gap:72px">
+<header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px"><img src="logo.png" alt="QuantDecision" style="width:160px;height:auto;padding:8px;background:#fff;border-radius:8px"><nav style="display:flex;flex-wrap:wrap;gap:20px"><a href="index.html">Accueil</a><a href="services.html">Services</a><a href="projets.html">Projets</a><a href="equipe.html">Équipe</a><a href="etudiants.html">Étudiants</a><a href="contact.html">Contact</a></nav></header><section style="display:flex;flex-direction:column;gap:20px;max-width:760px;font-size:18px;line-height:1.6"><p style="margin:0"><a href="etudiants.html">← Tous les projets</a> · <a href="projet08.html">Projet suivant →</a></p><h1 style="margin:0;font-size:40px;line-height:1.15">7. Tableau de bord interactif</h1><p style="margin:0;color:#f5b942;font-weight:700">Outils : Power BI ou Tableau</p><p style="margin:0">Les managers veulent explorer eux-mêmes les résultats sans demander un nouveau fichier.</p><div style="background:#141d4d;border:1px solid #2c3a7a;border-radius:12px;padding:24px"><h2 style="margin:0 0 8px;font-size:22px">Objectif</h2><p style="margin:0">Suivre tendances et résultats par région.</p></div><h2 style="margin:0;font-size:22px">Étapes</h2><ol style="margin:0"><li>Définir les questions et indicateurs.</li><li>Créer un modèle avec une table calendrier.</li><li>Ajouter courbes, carte et filtres.</li><li>Faire tester le tableau par une autre personne.</li></ol><h2 style="margin:0;font-size:22px">Livrable</h2><p style="margin:0">Un tableau de bord et une courte démonstration.</p><h2 style="margin:0;font-size:22px">Piège à éviter</h2><p style="margin:0">Surcharger la page de graphiques.</p><div><a href="https://www.kaggle.com/datasets?search=global+superstore" target="_blank" rel="noopener" style="display:inline-block;padding:12px 0">Rechercher sur Kaggle →</a></div></section></div>
+</div>
+
+</body>
+</html>
