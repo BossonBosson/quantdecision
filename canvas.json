@@ -1,7 +1,7 @@
 {
   "artboards": [
     {
-      "file": "Main.dc.html",
+      "file": "index.html",
       "x": 0,
       "y": 0,
       "w": 1280,
@@ -9,7 +9,7 @@
       "expand": "fill"
     },
     {
-      "file": "Etudiants.dc.html",
+      "file": "etudiants.html",
       "x": 1360,
       "y": 0,
       "w": 1280,
